@@ -273,7 +273,7 @@
     cursor: pointer;
   }
 
-  /* ── 4. NATIVE PROMO CARD (إعلان مدمج) ── */
+  /* ── 4. NATIVE PROMO CARD (الرابط الصحيح) ── */
   .native-promo-card {
     grid-column: 1 / -1;
     background: linear-gradient(135deg, rgba(201,168,76,0.12), rgba(22,22,22,0.95));
@@ -298,7 +298,9 @@
     font-weight: 700;
     font-size: 13px;
     white-space: nowrap;
+    transition: transform 0.2s;
   }
+  .native-promo-btn:hover { transform: scale(1.03); }
 
   /* ── 5. FOOTER & SPECIAL OFFER CTA ── */
   .footer-cta-box {
@@ -417,7 +419,7 @@
   <div id="content"></div>
   <div class="no-results" id="noResults">لم يتم العثور على نتائج لبحثك 🔎</div>
 
-  <!-- 5. بانر العرض الخاص للمنتجات المجانية في التذييل -->
+  <!-- 5. بانر المنتجات المجانية -->
   <div class="footer-cta-box">
     <h3>🎁 استكشف مكتبة الموارد التعليمية المجانية</h3>
     <p>حمّل المزيد من الكتيبات، أوراق العمل، والأدوات الرقمية المصممة خصيصاً لمساندة المعلم والمعلمة في الميدان التعليمي.</p>
@@ -726,7 +728,7 @@ function renderAll(filter = '') {
       grid.appendChild(card);
     });
 
-    // 4. بطاقة الإعلان المدمجة الخاصة بمنتج "دليل إدارة الصف بالذكاء الاصطناعي"
+    // 4. بطاقة الإعلان المدمجة الخاصة بـ "دليل إدارة الصف بالذكاء الاصطناعي" مع الرابط المصحح
     if (cat.id === "classroom-management" || (currentCategory === 'all' && catIdx === 3)) {
       const promoCard = document.createElement('div');
       promoCard.className = 'native-promo-card';
@@ -735,7 +737,7 @@ function renderAll(filter = '') {
           <div class="native-promo-title">📘 دليل إدارة الصف بالذكاء الاصطناعي (الدليل العملي الشامل)</div>
           <div class="native-promo-desc">استراتيجيات وحلول جاهزة للتعامل مع التحديات الصفية وتوفير وقت المعلم.</div>
         </div>
-        <a href="https://digibasktstore.com/rRavaQd" target="_blank" class="native-promo-btn">اكتشف المنتج الآن ←</a>
+        <a href="https://digibasktstore.com/NAPNBDn" target="_blank" class="native-promo-btn">اكتشف المنتج الآن ←</a>
       `;
       grid.appendChild(promoCard);
     }
